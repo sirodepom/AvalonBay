@@ -2,9 +2,19 @@
 
 A social open world adventure for TaleWeaver.
 
-A fresh start on a sunny Mediterranean island. Make friends, find love, and create your own story. Explore a lively coastal town where relationships can grow closer and more intimate.
+A fresh start on a sunny Mediterranean island. Make friends, find love, explore intimate relationships and create your own story in a lively coastal town.
 
-An experimental character-driven open world for TaleWeaver, primarily tested with DeepSeek V4.1 Flash.
+## About
+
+Avalon Bay is an experimental, character-driven open world where you are free to explore, meet people, develop relationships and see where life takes you.
+
+The world is designed to encourage emergent interactions and different kinds of storytelling.
+
+Spoilers – A few things to discover:
+- A diverse cast of NPCs exploring familiar character archetypes and social situations.
+- A yandere character in the park, designed to test proactive NPC behavior.
+- The Aegis basement beneath the Avalon Office, used to experiment with quests, dynamic generation and combat.
+- Plenty of slice-of-life and relationship opportunities.
 
 ## Content note
 
@@ -21,3 +31,5 @@ To import manually, download `avalon-bay/adventure.adv` and its `assets/` folder
 Created by Sirodepom. Built with [TaleWeaver](https://github.com/jschm42/taleweaver).
 
 Adventure and assets are provided under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+
+Artwork generated locally using FLUX.2 Klein 9B by Black Forest Labs.
