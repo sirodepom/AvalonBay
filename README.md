@@ -16,15 +16,40 @@ Spoilers – A few things to discover:
 - The Aegis basement beneath the Avalon Office, used to experiment with quests, dynamic generation and combat.
 - Plenty of slice-of-life and relationship opportunities.
 
+
 ## Content note
 
-Avalon Bay includes mature relationship themes and is intended for adults (18+).
+Avalon Bay contains no explicit sexual or graphic violent content. However, its open-ended nature allows relationships and situations to develop in mature directions, depending on player choices. Adult themes may emerge naturally during gameplay.
+The content guidelines ask the AI to stay within a 16+ rating, but the results may vary depending on the model used.
+
 
 ## Install
 
-This repository includes a TaleWeaver `library.json` index and the adventure files under `avalon-bay/`. In TaleWeaver, add this repository as a custom adventure library if your installation supports custom library URLs.
+This adventure is rated 16+. TaleWeaver hides anything above 12+ by default,
+so an administrator must first raise the maximum content rating to 16+ or higher.
 
-To import manually, download `avalon-bay/adventure.adv` and its `assets/` folder, or create an `.adz` archive from those two items and import it in TaleWeaver.
+**From the adventure library (administrator):**
+1. In the Admin console, go to Catalogs → Adventure sources.
+2. Allow content rating 16+.
+3. Add the source: https://github.com/sirodepom/AvalonBay
+4. Open the Library, select this source and install Avalon Bay.
+
+**Manual import:**
+Create a `.adz` archive (zip) containing `adventure.adv` and the `assets/` folder
+from `avalon-bay/`, then import it in TaleWeaver. The rating limit also applies.
+
+
+## Changelog
+
+### 0.1.1
+- New characters and locations, some rearrangement
+- Added a 16+ content rating, supported by the newer TaleWeaver version
+- Re-exported with a more recent version of TaleWeaver
+- The adventure ID has changed: TaleWeaver will treat this version as a new adventure, not as an update of 0.1.0
+
+### 0.1.0
+- Initial release
+
 
 ## Credits and license
 
